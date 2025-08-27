@@ -1,19 +1,7 @@
 # BinaryTreeOpgave1
 
-This project implements a simple Binary Search Tree (BST) with traversals, utilities, and a tiny runner.
 
-What’s included
-- BST with: insert, search, delete, preorder, inorder, postorder, isLeaf, isInternal, height, sum (Integer), findMin, findMax.
-- Main program to build the specific tree from the assignment and print results.
 
-Build and run
-- In IntelliJ: Open the project, ensure a JDK is configured, and run bst.Main.
-- From terminal (if JDK is available):
-  - Windows (PowerShell):
-    - `Set-Location -Path <project-dir>`
-    - `New-Item -ItemType Directory -Path out -Force | Out-Null`
-    - `javac -d out *.java`
-    - `java -cp out bst.Main`
 
 Tree construction (insertion order)
 45, 22, 77, 11, 30, 90, 15, 25, 88

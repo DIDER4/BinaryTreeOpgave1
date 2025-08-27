@@ -18,9 +18,9 @@ Dvs. kald metoden insert med værdierne i træet i en passende rækkefølge.
 - Opgave 2
    
     Implementer ved testdrevet udvikling nedenstående metoder i det udleverede binære træ.
-   - isLeaf //      der afgør om en knude er et blad
-   - isInternal //  der afgør om en knuder er intern
-   - height //      der returnerer højden på det binære søgetræ
+   - `isLeaf //      der afgør om en knude er et blad`
+   - `isInternal //  der afgør om en knuder er intern`
+   - `height //      der returnerer højden på det binære søgetræ`
 
 
 - Opgave 3
@@ -32,7 +32,7 @@ Dvs. kald metoden insert med værdierne i træet i en passende rækkefølge.
 - Opgave 4
    
     Tilføj nedenstående metoder i det udleverede binære søgetræ:
-   - findMax – metoden skal returnere det største element i søgetræet
-   - findMin – metoden skal returnere det mindste element i søgetræet
+   - `findMax – metoden skal returnere det største element i søgetræet`
+   - `findMin – metoden skal returnere det mindste element i søgetræet`
    
   Hvad er Store O (tidskompleksiteten) for ovenstående metoder?
